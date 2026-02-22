@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>GrandCraft | Servidor Minecraft</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #020617, #0f172a);
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    background: #020617;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #22c55e;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #22c55e;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+.ip-box {
+    margin-top: 25px;
+    background: #020617;
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 20px;
+    border: 1px solid #22c55e;
+}
+
+.discord-btn {
+    margin-top: 20px;
+    display: inline-block;
+    background: #5865F2;
+    padding: 12px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.discord-btn:hover {
+    transform: scale(1.05);
+}
+
+/* SHOP */
+.shop {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.shop h2 {
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #334155;
+}
+
+.price {
+    color: #22c55e;
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+button {
+    background: #22c55e;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #020617;
+    text-align: center;
+    color: #94a3b8;
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <h1>GrandCraft</h1>
+    <div>
+        <a href="#">Inicio</a>
+        <a href="#tienda">Tienda</a>
+        <a href="https://discord.gg/GrandCraft" target="_blank">Discord</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h2>Bienvenido a GrandCraft</h2>
+    <p>Survival • Economía • Eventos • Comunidad activa</p>
+    <div class="ip-box">IP: GrandCraft</div>
+    <br>
+    <a class="discord-btn" href="https://discord.gg/GrandCraft" target="_blank">
+        Unirse al Discord
+    </a>
+</section>
+
+<section class="shop" id="tienda">
+    <h2>Spots de Compras</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Rango VIP</h3>
+            <p>Comandos y beneficios exclusivos</p>
+            <div class="price">$3</div>
+            <button>Comprar</button>
+        </div>
+
+        <div class="card">
+            <h3>Rango MVP</h3>
+            <p>Kits especiales y ventajas</p>
+            <div class="price">$6</div>
+            <button>Comprar</button>
+        </div>
+
+        <div class="card">
+            <h3>Llaves Crate</h3>
+            <p>5 llaves con recompensas</p>
+            <div class="price">$2</div>
+            <button>Comprar</button>
+        </div>
+
+        <div class="card">
+            <h3>Dinero del servidor</h3>
+            <p>50,000 monedas</p>
+            <div class="price">$1</div>
+            <button>Comprar</button>
+        </div>
+
+        <div class="card">
+            <h3>Protección de terreno</h3>
+            <p>Protege tu base</p>
+            <div class="price">$2</div>
+            <button>Comprar</button>
+        </div>
+
+        <div class="card">
+            <h3>Nombre de color</h3>
+            <p>Personaliza tu chat</p>
+            <div class="price">$1</div>
+            <button>Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+© 2026 GrandCraft | Servidor Oficial
+</footer>
+
+</body>
+</html>
